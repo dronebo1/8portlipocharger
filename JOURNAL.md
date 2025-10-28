@@ -13,3 +13,12 @@ After coming up with the concept of a 8 port 12S lipo charger, I'm now looking t
 ![image](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTU5OSwicHVyIjoiYmxvYl9pZCJ9fQ==--26c7da215fefc1099df5454fe47b042e9d3f0f04/image.png)
   
 
+## 10/27/2025 - More parts selection, orgainizing specs  
+
+Continued to look through JLC for parts, and began looking through datasheets to complie the relavent specs (for this use case) into the sheet to select later. Also working on how to measure cell IR.
+
+![image](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NjA5NywicHVyIjoiYmxvYl9pZCJ9fQ==--59dcaac89cd1071dcaf2f9fd0ee3bc7a33e7a377/image.png)
+
+![image](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NjA5OCwicHVyIjoiYmxvYl9pZCJ9fQ==--bdb86bd75fcbbc60077b4454633a2673ea6a8cac/image.png)
+  
+
